@@ -1,0 +1,11 @@
+k3d cluster deployment
+
+Postgres inside cluster
+
+Flask inside cluster
+
+Telepresence intercept working
+
+HTTP selective routing
+
+Local debugging replacing a real microservice
